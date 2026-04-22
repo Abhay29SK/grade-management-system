@@ -1,0 +1,170 @@
+# 📘 Grade Management System Documentation
+
+---
+
+## 1. 📌 Introduction
+
+The Grade Management System is a Java console application designed to manage and analyze student academic performance. It uses arrays and object-oriented design to organize and process data.
+
+---
+
+## 2. 🏗️ System Architecture
+
+The system follows a **simple modular architecture**:
+
+```
+User Input (Scanner)
+        ↓
+GradeManagementSystem (Main Controller)
+        ↓
+GradeCalculator (Logic Processing)
+        ↓
+StudentGrade (Data Model)
+        ↓
+ReportGenerator (Output Reports)
+```
+
+---
+
+## 3. 📊 UML Class Diagram
+
+```
++----------------------+
+|   StudentGrade       |
++----------------------+
+| - name : String      |
+| - marks : double[]   |
++----------------------+
+| + getName()          |
+| + getMarks()         |
++----------------------+
+
++-----------------------------+
+| GradeManagementSystem       |
++-----------------------------+
+| - students : ArrayList      |
+| - scanner : Scanner         |
++-----------------------------+
+| + main()                    |
+| + addStudent()              |
+| + viewStudents()            |
+| + showAverages()            |
+| + topPerformers()           |
++-----------------------------+
+
++----------------------+
+| GradeCalculator      |
++----------------------+
+| + calculateAverage() |
+| + getGrade()         |
++----------------------+
+
++----------------------+
+| ReportGenerator      |
++----------------------+
+| + generateReport()   |
++----------------------+
+```
+
+---
+
+## 4. 🔄 Working Flow
+
+### Add Student
+
+1. User selects option
+2. System asks for name and marks
+3. Data is stored in array/object
+4. Confirmation message is shown
+
+### View Students
+
+1. System reads all stored data
+2. Displays in formatted table
+
+### Calculate Averages
+
+1. Average calculated using loop
+2. Grade assigned using if-else
+
+### Generate Report
+
+1. Subject averages calculated
+2. Students sorted by performance
+3. Grade distribution displayed
+
+---
+
+## 5. 🧠 OOP Concepts Used
+
+### Encapsulation
+
+* Data stored in `StudentGrade` class
+* Access via getter methods
+
+### Modularity
+
+* Separate classes for logic, data, and reporting
+
+### Reusability
+
+* Methods like `calculateAverage()` reused across program
+
+---
+
+## 6. 📐 Data Structures Used
+
+| Structure          | Purpose                        |
+| ------------------ | ------------------------------ |
+| Array (`double[]`) | Store marks of subjects        |
+| ArrayList          | Store multiple student records |
+
+---
+
+## 7. ⚙️ Key Algorithms
+
+### Average Calculation
+
+```
+sum of marks / number of subjects
+```
+
+### Sorting (Top Performers)
+
+* Simple nested loop sorting (based on average)
+
+---
+
+## 8. 🔐 Validation & Error Handling
+
+* Ensures marks are between 0 and 100
+* Uses try-catch to handle invalid inputs
+* Prevents program crashes
+
+---
+
+## 9. 🧪 Testing
+
+| Scenario      | Expected Result   |
+| ------------- | ----------------- |
+| Valid marks   | Accepted          |
+| Invalid input | Error message     |
+| No students   | "No data" message |
+
+---
+
+## 10. ⚠️ Limitations
+
+* No data persistence
+* No GUI interface
+* Fixed subject count
+
+---
+
+## 11. 🚀 Scope for Improvement
+
+* Add file storage (save/load data)
+* Add search functionality
+* Improve UI
+
+---
